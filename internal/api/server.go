@@ -2,8 +2,9 @@ package api
 
 import (
 	"net/http"
-	"rest/internal/api/auth"
-	"rest/internal/repository/memstorage"
+
+	"github.com/Dorrrke/task-track-bruno/internal/api/auth"
+	"github.com/Dorrrke/task-track-bruno/internal/repository/memstorage"
 
 	"github.com/gin-gonic/gin"
 )

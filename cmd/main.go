@@ -2,10 +2,11 @@ package main
 
 import (
 	"fmt"
-	"rest/internal/api"
-	"rest/internal/api/auth"
-	"rest/internal/repository/memstorage"
 	"time"
+
+	"github.com/Dorrrke/task-track-bruno/internal/api"
+	"github.com/Dorrrke/task-track-bruno/internal/api/auth"
+	"github.com/Dorrrke/task-track-bruno/internal/repository/memstorage"
 )
 
 func main() {

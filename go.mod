@@ -1,4 +1,4 @@
-module rest
+module github.com/Dorrrke/task-track-bruno
 
 go 1.27.4
 

@@ -2,7 +2,8 @@ package memstorage
 
 import (
 	"fmt"
-	"rest/internal/domain/models"
+
+	"github.com/Dorrrke/task-track-bruno/internal/domain/models"
 )
 
 type Storage struct {

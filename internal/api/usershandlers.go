@@ -3,9 +3,10 @@ package api
 import (
 	"errors"
 	"net/http"
-	domainerrors "rest/internal/domain/errors"
-	"rest/internal/domain/models"
 	"uuid"
+
+	domainerrors "github.com/Dorrrke/task-track-bruno/internal/domain/errors"
+	"github.com/Dorrrke/task-track-bruno/internal/domain/models"
 
 	"github.com/gin-gonic/gin"
 	"golang.org/x/crypto/bcrypt"
