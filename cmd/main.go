@@ -1,6 +1,7 @@
 package main
 
 import (
+	"fmt"
 	"rest/internal/api"
 	"rest/internal/api/auth"
 	"rest/internal/repository/memstorage"
@@ -8,6 +9,8 @@ import (
 )
 
 func main() {
+	fmt.Println("Start Task Trak API")
+
 	tm := auth.NewTokenManager(
 		[]byte("super_secret"),
 		"TaskTrekerAPI",
